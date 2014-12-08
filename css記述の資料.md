@@ -13,3 +13,17 @@
     white      | #ffffff
 
     基本的にグレースケールで表現
+
+# 文字大きさ指定の例
+
+    keyword  | point
+    --------------------
+    xx-large | 36
+    x-large  | 24
+    large    | 18
+    medium   | 14
+    small    | 13
+    x-small  | 12
+    xx-small | 11
+
+    pointでの大きさの目安(概算)
